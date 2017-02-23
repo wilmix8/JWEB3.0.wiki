@@ -89,3 +89,9 @@ i)  JWEB3  Advanced Business(WAB)
 =================================
 JWEB3  is focused  on  interaction  with JSWORD  this   is wilmix  Advanced Business(WAB).
 This is to overtake competitors.
+
+
+j) JWEB EMC AND EML
+=======================
+
+JWEB  EMC  AN  EML  is  focused on  Internal Advanced Business  DOTWEB interaction
